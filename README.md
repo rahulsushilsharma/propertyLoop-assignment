@@ -1,0 +1,2 @@
+# -PropertyLoop-assignment
+ PropertyLoop-assignment
